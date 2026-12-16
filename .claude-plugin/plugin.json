@@ -1,0 +1,7 @@
+{
+  "name": "barre-usage",
+  "version": "0.3.0",
+  "description": "Usage Claude (5 h et semaine) sous la saisie, près du modèle ; un clic ouvre le détail en popup",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

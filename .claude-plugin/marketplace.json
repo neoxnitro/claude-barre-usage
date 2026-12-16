@@ -1,0 +1,5 @@
+{
+  "name": "claude-barre-usage",
+  "owner": { "name": "neoxnitro" },
+  "plugins": [{ "name": "barre-usage", "source": "./" }]
+}
